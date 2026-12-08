@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <!-- Baris ini membuat website tampil pas di HP -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flower Garden – Toko Bunga Cantik</title>
+  <!-- Menyambungkan file desain (CSS) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== MENU ATAS ===== -->
+  <header class="menu">
+    <a class="logo" href="#beranda">🌸 Flower Garden</a>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#koleksi">Koleksi</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- ===== 1. BERANDA ===== -->
+  <section id="beranda" class="beranda">
+    <div class="beranda-teks">
+      <h1>Flower Garden</h1>
+      <h2>Selamat Datang di Flower Garden</h2>
+      <p>
+        Toko bunga yang menyediakan bunga segar untuk hadiah, dekorasi,
+        dan hari spesial Anda. Pilih bunga favoritmu, kami siap mengantarnya.
+      </p>
+      <a class="tombol" href="#koleksi">Lihat Koleksi</a>
+    </div>
+
+    <!-- Gambar beranda: ganti alamat di src jika ingin gambar lain -->
+    <div class="beranda-gambar">
+      <img src="img/tulip.webp"
+           alt="Bunga mawar yang cantik"
+           onerror="this.style.display='none'">
+    </div>
+  </section>
+
+  <!-- ===== 2. KOLEKSI BUNGA ===== -->
+  <section id="koleksi" class="koleksi">
+    <h2 class="judul">Koleksi Bunga</h2>
+    <p class="subjudul">Pilih bunga favoritmu</p>
+
+    <div class="daftar">
+
+      <!-- KARTU 1: Mawar. Salin blok ini untuk menambah bunga baru -->
+      <div class="kartu">
+        <div class="foto">
+          <span class="emoji-cadangan">🌹</span>
+          <img src="img/mawar merah.avif"
+               alt="Bunga Mawar" onerror="this.style.display='none'">
+        </div>
+        <h3>Bunga Mawar 🌹</h3>
+        <p class="harga">Rp 50.000</p>
+        <a class="tombol" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20mau%20beli%20Bunga%20Mawar">Beli Sekarang</a>
+      </div>
+
+      <!-- KARTU 2: Tulip -->
+      <div class="kartu">
+        <div class="foto">
+          <span class="emoji-cadangan">🌷</span>
+          <img src="img/tulip merah.webp"
+               alt="Bunga Tulip" onerror="this.style.display='none'">
+        </div>
+        <h3>Bunga Tulip 🌷</h3>
+        <p class="harga">Rp 60.000</p>
+        <a class="tombol" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20mau%20beli%20Bunga%20Tulip">Beli Sekarang</a>
+      </div>
+
+      <!-- KARTU 3: Matahari -->
+      <div class="kartu">
+        <div class="foto">
+          <span class="emoji-cadangan">🌻</span>
+          <img src="img/sun flower.jpg"
+               alt="Bunga Matahari" onerror="this.style.display='none'">
+        </div>
+        <h3>Bunga Matahari 🌻</h3>
+        <p class="harga">Rp 40.000</p>
+        <a class="tombol" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20mau%20beli%20Bunga%20Matahari">Beli Sekarang</a>
+      </div>
+
+      <!-- KARTU 4: Lily -->
+      <div class="kartu">
+        <div class="foto">
+          <span class="emoji-cadangan">🌸</span>
+          <img src="img/lily.jpg"
+               alt="Bunga Lily" onerror="this.style.display='none'">
+        </div>
+        <h3>Bunga Lily 🌸</h3>
+        <p class="harga">Rp 55.000</p>
+        <a class="tombol" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20mau%20beli%20Bunga%20Lily">Beli Sekarang</a>
+      </div>
+
+      <!-- KARTU 5: Anggrek -->
+      <div class="kartu">
+        <div class="foto">
+          <span class="emoji-cadangan">🪷</span>
+          <img src="img/bunga anggrek.jpg"
+               alt="Bunga Anggrek" onerror="this.style.display='none'">
+        </div>
+        <h3>Bunga Anggrek 🪷</h3>
+        <p class="harga">Rp 120.000</p>
+        <a class="tombol" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20mau%20beli%20Bunga%20Anggrek">Beli Sekarang</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== 3. TENTANG KAMI ===== -->
+  <section id="tentang" class="tentang">
+    <h2 class="judul">Tentang Kami</h2>
+    <p>
+      Flower Garden adalah toko bunga yang berdiri dengan satu tujuan:
+      menghadirkan senyum lewat bunga. Kami memilih bunga yang segar setiap hari
+      dan merangkainya dengan penuh perhatian, baik untuk ulang tahun,
+      pernikahan, maupun sekadar hadiah kecil untuk orang tersayang.
+    </p>
+  </section>
+
+  <!-- ===== 4. KONTAK ===== -->
+  <section id="kontak" class="kontak">
+    <h2 class="judul">Kontak</h2>
+    <div class="daftar">
+      <div class="kartu-kontak">
+        <span>📱</span>
+        <h3>WhatsApp</h3>
+        <p>0838-5486-7347</p>
+      </div>
+      <div class="kartu-kontak">
+          <span>📷</span>
+        <h3>Instagram</h3>
+        <p>@flowergarden.id</p>
+      </div>
+      <div class="kartu-kontak">
+        <span>📍</span>
+        <h3>Alamat Toko</h3>
+        <p>Jl. Melati No. 10, Jakarta</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Flower Garden. Dibuat dengan 💗</p>
+  </footer>
+
+</body>
+</html>

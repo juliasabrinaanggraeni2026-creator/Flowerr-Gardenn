@@ -1,0 +1,230 @@
+/* ===== WARNA (ubah di sini jika ingin ganti warna) ===== */
+:root {
+  --pink: #f9d5e0;        /* pink pastel */
+  --pink-tua: #d9668f;    /* pink untuk tombol & judul */
+  --hijau: #dff0d8;       /* hijau muda */
+  --putih: #ffffff;
+  --teks: #4a3a40;
+}
+
+/* ===== PENGATURAN DASAR ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;   /* geser halus saat klik menu */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--teks);
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+}
+
+/* ===== TOMBOL ===== */
+.tombol {
+  display: inline-block;
+  background-color: #d9668f;
+  color: var #ffffff;
+  text-decoration: none;
+  padding: 10px 24px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.tombol:hover {
+  background: #f0a8c3;
+}
+
+/* ===== MENU ATAS ===== */
+.menu {
+  background-color:  #edb6c7;
+  padding: 14px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;          /* di HP menu turun ke bawah logo */
+  gap: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--pink-tua);
+  text-decoration: none;
+}
+
+.menu nav a {
+  color: var(--teks);
+  text-decoration: none;
+  margin-left: 16px;
+}
+
+.menu nav a:hover {
+  color: var(#d9668f);
+}
+
+/* ===== BERANDA ===== */
+.beranda {
+  background: linear-gradient(135deg, var(--hijau));
+  padding: 70px 5%;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.beranda-teks {
+  flex: 1 1 300px;
+}
+
+.beranda-teks h1 {
+  font-size: 3rem;
+  color: var(--pink-tua);
+}
+
+.beranda-teks h2 {
+  font-size: 1.5rem;
+  margin: 8px 0 14px;
+}
+
+.beranda-teks p {
+  margin-bottom: 22px;
+}
+
+.beranda-gambar {
+  flex: 1 1 300px;
+  height: 320px;
+  border-radius: 24px;
+  overflow: hidden;
+  position: relative;
+  background: var(--putih);
+}
+
+/* ===== GAMBAR & EMOJI CADANGAN ===== */
+/* Emoji tampil di belakang gambar. Jika gambar gagal dimuat,
+   emoji ini yang terlihat, jadi tampilan tetap cantik. */
+.emoji-cadangan {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5rem;
+}
+
+.beranda-gambar img,
+.foto img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* gambar terpotong rapi, tidak gepeng */
+}
+
+/* ===== JUDUL BAGIAN ===== */
+section {
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.judul {
+  font-size: 2rem;
+  color: var(--pink-tua);
+  margin-bottom: 8px;
+}
+
+.subjudul {
+  margin-bottom: 30px;
+}
+
+/* ===== KARTU BUNGA ===== */
+.daftar {
+  display: grid;
+  /* otomatis: 1 kolom di HP, beberapa kolom di laptop */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.kartu {
+  background: var(--putih);
+  border: 2px solid var(--pink);
+  border-radius: 20px;
+  padding: 16px;
+}
+
+.foto {
+  position: relative;
+  height: 200px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--pink);
+  margin-bottom: 12px;
+}
+
+.kartu h3 {
+  margin-bottom: 4px;
+}
+
+.harga {
+  color: #5f8a5a;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* ===== TENTANG KAMI ===== */
+.tentang {
+  background-color: #a9dfbf;
+}
+
+.tentang p {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* ===== KONTAK ===== */
+.kartu-kontak {
+  background-color: #f9d5e0;
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.kartu-kontak span {
+  font-size: 2rem;
+}
+
+.kartu-kontak h3 {
+  margin: 6px 0 2px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #d9668f;
+  color: var(--putih);
+  text-align: center;
+  padding: 18px;
+}
+
+/* ===== TAMPILAN HP ===== */
+@media (max-width: 600px) {
+  .beranda-teks h1 {
+    font-size: 2.3rem;
+  }
+  .beranda-gambar {
+    height: 240px;
+  }
+}
